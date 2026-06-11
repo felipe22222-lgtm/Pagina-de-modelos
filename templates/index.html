@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOPHIEPRODUCTIONS — Agencia de Modelos</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">SOPHIEPRODUCTIONS</a>
+  <ul class="nav-links">
+    <li><a href="#portfolio">Portafolio</a></li>
+    <li><a href="#nosotros">Agencia</a></li>
+    <li><a href="#casting">Casting</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-tag">Agencia de Modelos Editorial</p>
+    <h1 class="hero-title">Arte.<br><em>Elegancia.</em><br>Visión.</h1>
+    <p class="hero-desc">Representamos el talento extraordinario que define las tendencias de la moda editorial latinoamericana y global.</p>
+    <a href="#portfolio" class="hero-cta">Ver portafolio</a>
+  </div>
+  <div class="hero-right">
+    <div class="hero-image-grid">
+      <div class="hero-img-cell"><img src="{{ url_for('static', filename='imagenes/modelo1.jpg') }}" style="width:100%;height:100%;object-fit:cover;"></div>
+      <div class="hero-img-cell"><img src="{{ url_for('static', filename='imagenes/modelo2.jpg') }}" style="width:100%;height:100%;object-fit:cover;"></div>
+      <div class="hero-img-cell"><img src="{{ url_for('static', filename='imagenes/modelo3.jpg') }}" style="width:100%;height:100%;object-fit:cover;"></div>
+    </div>
+    <div class="hero-overlay"></div>
+  </div>
+</section>
+
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Moda Editorial <span>✦</span></span>
+    <span class="marquee-item">Alta Costura <span>✦</span></span>
+    <span class="marquee-item">Campañas Publicitarias <span>✦</span></span>
+    <span class="marquee-item">Pasarela Internacional <span>✦</span></span>
+    <span class="marquee-item">Fotografía Editorial <span>✦</span></span>
+    <span class="marquee-item">Fashion Week <span>✦</span></span>
+    <span class="marquee-item">Moda Editorial <span>✦</span></span>
+    <span class="marquee-item">Alta Costura <span>✦</span></span>
+    <span class="marquee-item">Campañas Publicitarias <span>✦</span></span>
+    <span class="marquee-item">Pasarela Internacional <span>✦</span></span>
+    <span class="marquee-item">Fotografía Editorial <span>✦</span></span>
+    <span class="marquee-item">Fashion Week <span>✦</span></span>
+  </div>
+</div>
+
+<section class="section" id="portfolio">
+  <div class="section-header reveal">
+    <div>
+      <p class="section-label">Nuestros Modelos</p>
+      <h2 class="section-title">El <em>portafolio</em><br>de élite</h2>
+    </div>
+    <a href="#" class="section-link">Ver todos →</a>
+  </div>
+  <div class="portfolio-grid reveal">
+    <div class="model-card">
+      <div class="card-bg bg1">
+        <img src="{{ url_for('static', filename='imagenes/modelo1.jpg') }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        <div class="card-overlay"></div>
+        <div class="card-info"><p class="card-name">Valentina Reyes</p><p class="card-cat">Editorial · Pasarela</p></div>
+      </div>
+      <span class="card-number">01</span>
+    </div>
+    <div class="model-card">
+      <div class="card-bg bg2">
+        <img src="{{ url_for('static', filename='imagenes/modelo2.jpg') }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        <div class="card-overlay"></div>
+        <div class="card-info"><p class="card-name">Camila Ortiz</p><p class="card-cat">Alta Costura</p></div>
+      </div>
+      <span class="card-number">02</span>
+    </div>
+    <div class="model-card">
+      <div class="card-bg bg3">
+        <img src="{{ url_for('static', filename='imagenes/modelo3.jpg') }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        <div class="card-overlay"></div>
+        <div class="card-info"><p class="card-name">Sofía Mendez</p><p class="card-cat">Campaña · Print</p></div>
+      </div>
+      <span class="card-number">03</span>
+    </div>
+    <div class="model-card">
+      <div class="card-bg bg4">
+        <img src="{{ url_for('static', filename='imagenes/modelo4.jpg') }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        <div class="card-overlay"></div>
+        <div class="card-info"><p class="card-name">Isabella Torres</p><p class="card-cat">Editorial · Digital</p></div>
+      </div>
+      <span class="card-number">04</span>
+    </div>
+    <div class="model-card">
+      <div class="card-bg bg5">
+        <img src="{{ url_for('static', filename='imagenes/modelo5.jpg') }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        <div class="card-overlay"></div>
+        <div class="card-info"><p class="card-name">Mariana Cruz</p><p class="card-cat">Pasarela · Lookbook</p></div>
+      </div>
+      <span class="card-number">05</span>
+    </div>
+  </div>
+</section>
+
+<div class="stats-band reveal">
+  <div class="stat-cell"><p class="stat-num">100<sup style="font-size:1.5rem">+</sup></p><p class="stat-label">Modelos representados</p></div>
+  <div class="stat-cell"><p class="stat-num">5</p><p class="stat-label">Años de experiencia</p></div>
+  <div class="stat-cell"><p class="stat-num">50</p><p class="stat-label">Marcas asociadas</p></div>
+  <div class="stat-cell"><p class="stat-num">Colombia</p><p class="stat-label">País de operación</p></div>
+</div>
+
+<section class="about-section" id="nosotros">
+  <div class="about-grid">
+    <div class="about-visual reveal">
+      <div class="about-frame"><img src="{{ url_for('static', filename='imagenes/agencia.jpg') }}" style="width:100%;height:100%;object-fit:cover;"></div>
+      <div class="about-badge"><span class="about-badge-num">15</span><span class="about-badge-text">años de<br>excelencia</span></div>
+    </div>
+    <div class="about-content reveal reveal-delay">
+      <p class="section-label">Sobre Nosotros</p>
+      <h2 class="section-title" style="margin-bottom:2rem;">Una agencia con<br><em>alma propia</em></h2>
+      <p class="about-body">Fundada en 2024, <strong>SOPHIEPRODUCTIONS</strong> nació de una visión clara: que la belleza latinoamericana merece un escenario global.</p>
+      <p class="about-body">No somos solo una agencia. Somos <strong>arquitectos de carreras</strong>. Cada modelo que representamos recibe formación, guía editorial y acceso a una red de contactos cultivada durante más de una década.</p>
+      <p class="about-body">Nuestra filosofía: el <strong>talento auténtico</strong> no necesita ser fabricado, solo necesita la plataforma correcta para brillar.</p>
+      <div class="about-pillars">
+        <div class="pillar"><p class="pillar-num">01</p><p class="pillar-title">Autenticidad</p><p class="pillar-desc">Celebramos la diversidad y la identidad única de cada modelo.</p></div>
+        <div class="pillar"><p class="pillar-num">02</p><p class="pillar-title">Excelencia</p><p class="pillar-desc">Estándares de clase mundial en cada proyecto y colaboración.</p></div>
+        <div class="pillar"><p class="pillar-num">03</p><p class="pillar-title">Visión</p><p class="pillar-desc">Anticipamos tendencias y posicionamos el talento estratégicamente.</p></div>
+        <div class="pillar"><p class="pillar-num">04</p><p class="pillar-title">Cuidado</p><p class="pillar-desc">El bienestar de nuestros modelos siempre es la prioridad.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="casting-section" id="casting">
+  <div class="section-header reveal">
+    <div><p class="section-label">Únete a SOPHIEPRODUCTIONS</p><h2 class="section-title">Aplica al<br><em>casting</em></h2></div>
+  </div>
+  <div class="casting-grid">
+    <div class="casting-info reveal">
+      <p class="casting-body">Buscamos rostros únicos con actitud, disciplina y pasión por la moda editorial. Si crees que tienes lo que se necesita, queremos conocerte.</p>
+      <ul class="casting-reqs">
+        <li>Edad entre 16 y 30 años (menores con autorización de padres)</li>
+        <li>Altura mínima 1.70m mujeres / 1.80m hombres para pasarela. Flexible para editorial y comercial</li>
+        <li>Sin experiencia previa necesaria. El potencial importa más que el portafolio</li>
+        <li>Disponibilidad para viajes nacionales e internacionales</li>
+        <li>Fotos recientes sin maquillaje (rostro, perfil, cuerpo completo)</li>
+        <li>Compromiso con formación continua y profesionalismo</li>
+      </ul>
+    </div>
+    <div class="reveal reveal-delay">
+      <div class="casting-form" id="castingForm">
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Nombre</label><input class="form-input" type="text" name="nombre" placeholder="Tu nombre"></div>
+          <div class="form-group"><label class="form-label">Apellido</label><input class="form-input" type="text" name="apellido" placeholder="Tu apellido"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Correo electrónico</label><input class="form-input" type="email" name="email" placeholder="tu@correo.com"></div>
+          <div class="form-group"><label class="form-label">Teléfono</label><input class="form-input" type="tel" name="telefono" placeholder="+57 300 000 0000"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Edad</label><input class="form-input" type="number" name="edad" placeholder="Ej. 22" min="16" max="35"></div>
+          <div class="form-group"><label class="form-label">Altura (cm)</label><input class="form-input" type="number" name="altura" placeholder="Ej. 175" min="150" max="210"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Ciudad</label><input class="form-input" type="text" name="ciudad" placeholder="Tu ciudad"></div>
+          <div class="form-group"><label class="form-label">Categoría de interés</label>
+            <select class="form-input form-select" name="categoria">
+              <option value="">Seleccionar...</option>
+              <option>Editorial</option>
+              <option>Pasarela / Runway</option>
+              <option>Comercial / Publicidad</option>
+              <option>Todas las anteriores</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group full"><label class="form-label">Cuéntanos sobre ti</label><textarea class="form-textarea" name="mensaje" placeholder="Tu experiencia, motivación y por qué quieres ser parte de ÉLUME..."></textarea></div>
+        </div>
+        <div class="upload-zone" onclick="document.getElementById('fileUpload').click()">
+          <div class="upload-icon">✦</div>
+          <p class="upload-text"><span>Clic para subir tus fotos</span><br>Rostro frontal · Perfil · Cuerpo completo<br>JPG, PNG — máx. 10MB por foto</p>
+          <input type="file" id="fileUpload" class="upload-hidden" multiple accept="image/*" onchange="handleFiles(this)">
+        </div>
+        <div id="fileList"></div>
+        <button class="form-submit" onclick="submitForm()">Enviar aplicación →</button>
+        <p class="form-note">Revisamos cada aplicación con cuidado.<br>Nos pondremos en contacto en un plazo de 5 días hábiles.</p>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <div class="success-icon">✦</div>
+        <h3 class="success-title">¡Aplicación recibida!</h3>
+        <p class="success-text">Gracias por tu interés en ÉLUME.<br>Hemos recibido tu información y la revisaremos con atención.<br><br>Nos pondremos en contacto contigo en los próximos 5 días hábiles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contacto">
+  <div>
+    <p class="footer-brand">SOPHIEPRODUCTIONS</p>
+    <p class="footer-tagline">Donde la belleza se convierte en arte y el talento trasciende fronteras. Representamos lo mejor de la moda editorial latinoamericana.</p>
+  </div>
+  <div class="footer-col"><h4>Agencia</h4><ul><li><a href="#nosotros">Nosotros</a></li><li><a href="#">Filosofía</a></li><li><a href="#">Clientes</a></li><li><a href="#">Prensa</a></li></ul></div>
+  <div class="footer-col"><h4>Modelos</h4><ul><li><a href="#portfolio">Mujeres</a></li><li><a href="#portfolio">Hombres</a></li><li><a href="#casting">Nuevos rostros</a></li><li><a href="#casting">Casting</a></li></ul></div>
+  <div class="footer-col"><h4>Contacto</h4><ul><li><a href="#">Bogotá, Colombia</a></li><li><a href="#">info@elume.co</a></li><li><a href="#">+57 300 000 0000</a></li><li><a href="#">Instagram</a></li></ul></div>
+</footer>
+<div class="footer-bottom">
+  <p>© 2026 SOPHIEPRODUCTIONS Agencia de Modelos. Todos los derechos reservados.</p>
+  <p>Diseñado con excelencia</p>
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
